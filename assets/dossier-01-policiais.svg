@@ -2,11 +2,11 @@
   <rect x="0.75" y="0.75" width="838.5" height="64.5" rx="9" fill="#131820" stroke="#4A3516" stroke-width="1.2" />
   <rect x="0.75" y="0.75" width="4.5" height="64.5" rx="2" fill="#D97706" />
 
-  <text x="22" y="28" fill="#F8FAFC" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Crimes letais contra policiais no Ceará (2013–2025)</text>
-  <text x="22" y="49" fill="#94A3B8" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400">Dados obtidos via LAI na SSPDS/CE · Vencedora do Prêmio Cláudio Weber Abramo 2025</text>
+  <text x="22" y="28" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Crimes letais contra policiais no Ceará (2013–2025)</text>
+  <text x="22" y="48" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">Dados obtidos via LAI na SSPDS/CE · Prêmio Cláudio Weber Abramo 2025</text>
 
-  <rect x="646" y="19" width="118" height="28" rx="6" fill="#1B222D" stroke="#313C4E" stroke-width="1" />
-  <text x="705" y="37" fill="#FBBF24" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">Prêmio Abramo</text>
+  <rect x="632" y="19" width="128" height="28" rx="6" fill="#1B222D" stroke="#313C4E" stroke-width="1" />
+  <text x="696" y="37" fill="#FBBF24" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">Prêmio Abramo</text>
 
-  <text x="818" y="38" fill="#E2E8F0" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="end">Abrir ↗</text>
+  <text x="818" y="38" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" text-anchor="end">Abrir ↗</text>
 </svg>

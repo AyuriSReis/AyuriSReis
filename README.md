@@ -5,12 +5,12 @@
 </a>
 
 <p align="center">
-  <a href="https://ayurisreis.github.io/portfolio/"><img src="./assets/btn-portfolio.svg" height="35" alt="Portfólio" /></a>&nbsp;
-  <a href="https://mapa-ceara-presidente.web.app"><img src="./assets/btn-mapa.svg" height="35" alt="Mapa das Urnas" /></a>&nbsp;
-  <a href="https://api-seguranca-viaria-ce.onrender.com/explorar"><img src="./assets/btn-api.svg" height="35" alt="API Segurança Viária" /></a>&nbsp;
-  <a href="https://ayurisreis.github.io/gabarito-enem-2026/"><img src="./assets/btn-enem.svg" height="35" alt="Gabarito ENEM" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/ayuri-reis-026317345/"><img src="./assets/btn-linkedin.svg" height="35" alt="LinkedIn" /></a>&nbsp;
-  <a href="mailto:areiscontatoprofissional@gmail.com"><img src="./assets/btn-email.svg" height="35" alt="E-mail" /></a>
+  <a href="https://ayurisreis.github.io/portfolio/"><img src="./assets/btn-portfolio.svg" height="32" alt="Portfólio" /></a>&nbsp;
+  <a href="https://mapa-ceara-presidente.web.app"><img src="./assets/btn-mapa.svg" height="32" alt="Mapa das Urnas" /></a>&nbsp;
+  <a href="https://api-seguranca-viaria-ce.onrender.com/explorar"><img src="./assets/btn-api.svg" height="32" alt="API Segurança Viária" /></a>&nbsp;
+  <a href="https://ayurisreis.github.io/gabarito-enem-2026/"><img src="./assets/btn-enem.svg" height="32" alt="Gabarito ENEM" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/ayuri-reis-026317345/"><img src="./assets/btn-linkedin.svg" height="32" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:areiscontatoprofissional@gmail.com"><img src="./assets/btn-email.svg" height="32" alt="E-mail" /></a>
 </p>
 
 <img src="./assets/sec-01-projects.svg" width="100%" alt="Projetos e repositórios" />

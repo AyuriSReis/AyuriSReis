@@ -8,8 +8,7 @@
       <stop offset="60%" stop-color="#0D1015" stop-opacity="0" />
     </linearGradient>
     <style>
-      .sans { font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
-      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
       @keyframes blink {
         0%, 49% { opacity: 1; }
         50%, 100% { opacity: 0; }
@@ -23,44 +22,38 @@
   <rect width="840" height="316" rx="12" fill="url(#glow)" />
   <rect x="0.75" y="0.75" width="838.5" height="314.5" rx="11.5" fill="none" stroke="#242C3A" stroke-width="1.5" />
 
-  <!-- Top Crimson Accent -->
-  <rect x="28" y="0" width="120" height="3.5" rx="1.5" fill="#DC2626" />
+  <rect x="32" y="0" width="116" height="3.5" rx="1.5" fill="#DC2626" />
 
-  <!-- Top Context Line -->
   <text x="32" y="38" fill="#F87171" class="sans" font-size="13" font-weight="600">Ciência de Dados &amp; Jornalismo</text>
   <text x="808" y="38" fill="#64748B" class="sans" font-size="13" font-weight="500" text-anchor="end">Fortaleza, CE  ·  UFC  ·  O POVO+</text>
 
-  <!-- Name (Large, crisp, straight) -->
-  <text x="32" y="96" fill="#F8FAFC" class="sans" font-size="46" font-weight="800" letter-spacing="-0.8">Ayuri Reis<tspan fill="#DC2626" class="cursor" dx="3">_</tspan></text>
+  <text x="32" y="96" fill="#F8FAFC" class="sans" font-size="45" font-weight="700" letter-spacing="-0.8">Ayuri Reis<tspan fill="#DC2626" class="cursor" dx="3">_</tspan></text>
 
-  <!-- Human, well-proportioned bio filling the width cleanly -->
-  <text x="32" y="136" fill="#E2E8F0" class="sans" font-size="16" font-weight="400">
-    Trabalho com coleta, raspagem e análise de dados públicos na Central de Dados O POVO+ e curso
+  <text x="32" y="136" fill="#E2E8F0" class="sans" font-size="15.5" font-weight="400">
+    Trabalho com coleta, raspagem e análise de dados públicos na Central de Dados O POVO+ e estudo
   </text>
-  <text x="32" y="160" fill="#E2E8F0" class="sans" font-size="16" font-weight="400">
-    Estatística/Dados na UFC. Desenvolvo pipelines em Python, APIs e bases próprias para reportagens.
+  <text x="32" y="160" fill="#E2E8F0" class="sans" font-size="15.5" font-weight="400">
+    na UFC. Desenvolvo pipelines em Python, APIs e bases próprias para reportagens investigativas.
   </text>
 
-  <!-- Divider -->
   <line x1="32" y1="186" x2="808" y2="186" stroke="#242C3A" stroke-width="1" />
 
-  <!-- Bottom Row: Award Card + 2 Clean Summary Cards (fills 32..808 = 776px cleanly) -->
-  <!-- Award Card (464px) -->
-  <rect x="32" y="204" width="464" height="88" rx="10" fill="#131820" stroke="#4A3516" stroke-width="1.2" />
+  <!-- Bottom Row (32..808 = 776px): 420 + 12 + 166 + 12 + 166 = 776px -->
+  <rect x="32" y="204" width="420" height="88" rx="10" fill="#131820" stroke="#4A3516" stroke-width="1.2" />
   <rect x="32" y="204" width="4" height="88" rx="2" fill="#D97706" />
-  <text x="52" y="230" fill="#FBBF24" class="sans" font-size="12" font-weight="700" letter-spacing="0.5">PRÊMIO CLÁUDIO WEBER ABRAMO 2025</text>
-  <text x="52" y="254" fill="#F8FAFC" class="sans" font-size="16" font-weight="700">Vencedor na categoria Dados Abertos</text>
-  <text x="52" y="275" fill="#94A3B8" class="sans" font-size="13.5">Investigação via LAI sobre violência letal contra policiais no Ceará</text>
+  <text x="50" y="229" fill="#FBBF24" class="sans" font-size="11.5" font-weight="700" letter-spacing="0.4">PRÊMIO CLÁUDIO WEBER ABRAMO 2025</text>
+  <text x="50" y="253" fill="#F8FAFC" class="sans" font-size="15.5" font-weight="700">Vencedor na categoria Dados Abertos</text>
+  <text x="50" y="274" fill="#94A3B8" class="sans" font-size="12.5">Levantamento via LAI sobre crimes contra policiais no CE</text>
 
-  <!-- Summary 1 (144px) -->
-  <rect x="510" y="204" width="142" height="88" rx="10" fill="#131820" stroke="#242C3A" stroke-width="1.2" />
-  <text x="528" y="230" fill="#94A3B8" class="sans" font-size="12" font-weight="600">Repositório aberto</text>
-  <text x="528" y="258" fill="#F8FAFC" class="sans" font-size="22" font-weight="800">17 notebooks</text>
-  <text x="528" y="277" fill="#64748B" class="sans" font-size="12.5">19 bases tratadas</text>
+  <!-- Summary 1 (166px wide, 18px bold -> plenty of margin!) -->
+  <rect x="464" y="204" width="166" height="88" rx="10" fill="#131820" stroke="#242C3A" stroke-width="1.2" />
+  <text x="482" y="229" fill="#94A3B8" class="sans" font-size="12" font-weight="600">Repositório aberto</text>
+  <text x="482" y="255" fill="#F8FAFC" class="sans" font-size="18.5" font-weight="700">17 notebooks</text>
+  <text x="482" y="275" fill="#64748B" class="sans" font-size="12.5">19 bases tratadas</text>
 
-  <!-- Summary 2 (142px) -->
-  <rect x="666" y="204" width="142" height="88" rx="10" fill="#131820" stroke="#242C3A" stroke-width="1.2" />
-  <text x="684" y="230" fill="#94A3B8" class="sans" font-size="12" font-weight="600">Aplicações no ar</text>
-  <text x="684" y="258" fill="#F8FAFC" class="sans" font-size="22" font-weight="800">APIs &amp; Mapas</text>
-  <text x="684" y="277" fill="#64748B" class="sans" font-size="12.5">FastAPI · Leaflet · TSE</text>
+  <!-- Summary 2 (166px wide, 18px bold -> plenty of margin!) -->
+  <rect x="642" y="204" width="166" height="88" rx="10" fill="#131820" stroke="#242C3A" stroke-width="1.2" />
+  <text x="660" y="229" fill="#94A3B8" class="sans" font-size="12" font-weight="600">Aplicações no ar</text>
+  <text x="660" y="255" fill="#F8FAFC" class="sans" font-size="18.5" font-weight="700">APIs &amp; Mapas</text>
+  <text x="660" y="275" fill="#64748B" class="sans" font-size="12.5">FastAPI · Leaflet · TSE</text>
 </svg>
