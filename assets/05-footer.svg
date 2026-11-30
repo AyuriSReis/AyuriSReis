@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 54" width="100%">
-  <line x1="0" y1="8" x2="1200" y2="8" stroke="#1E2532" stroke-width="1" />
-  <circle cx="16" cy="32" r="3.5" fill="#DC2626" />
-  <text x="28" y="36" fill="#5E6878" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11" font-weight="600" letter-spacing="1.2">AYURI REIS  //  CIÊNCIA DE DADOS, ENGENHARIA &amp; TRANSPARÊNCIA PÚBLICA</text>
-  <text x="1196" y="36" fill="#5E6878" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11" font-weight="600" text-anchor="end" letter-spacing="1.2">DADOS ABERTOS • CÓDIGO REPRODUTÍVEL</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 44" width="100%">
+  <line x1="0" y1="6" x2="840" y2="6" stroke="#242C3A" stroke-width="1" />
+  <text x="0" y="30" fill="#64748B" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Ayuri Reis · Fortaleza, CE</text>
+  <text x="840" y="30" fill="#64748B" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="end">areiscontatoprofissional@gmail.com</text>
 </svg>

@@ -1,99 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 316" width="100%">
   <defs>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#1A202C" />
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1C2330" />
     </pattern>
-    <linearGradient id="crimsonGlow" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#DC2626" stop-opacity="0.16" />
-      <stop offset="55%" stop-color="#DC2626" stop-opacity="0.02" />
-      <stop offset="100%" stop-color="#0A0C10" stop-opacity="0" />
-    </linearGradient>
-    <linearGradient id="topBar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#DC2626" />
-      <stop offset="65%" stop-color="#EF4444" />
-      <stop offset="100%" stop-color="#1E2532" />
-    </linearGradient>
-    <linearGradient id="waveLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#DC2626" stop-opacity="0.0" />
-      <stop offset="50%" stop-color="#DC2626" stop-opacity="0.45" />
-      <stop offset="100%" stop-color="#DC2626" stop-opacity="0.9" />
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DC2626" stop-opacity="0.12" />
+      <stop offset="60%" stop-color="#0D1015" stop-opacity="0" />
     </linearGradient>
     <style>
-      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
-      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; }
+      .sans { font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
       @keyframes blink {
         0%, 49% { opacity: 1; }
         50%, 100% { opacity: 0; }
       }
-      @keyframes pulse {
-        0%, 100% { opacity: 1; }
-        50% { opacity: 0.35; }
-      }
       .cursor { animation: blink 1.1s infinite; }
-      .pulse-dot { animation: pulse 2.2s ease-in-out infinite; }
     </style>
   </defs>
 
-  <!-- Main Frame -->
-  <rect width="1200" height="390" rx="14" fill="#0A0C10" />
-  <rect width="1200" height="390" rx="14" fill="url(#dots)" />
-  <rect width="1200" height="390" rx="14" fill="url(#crimsonGlow)" />
-  <rect x="0.75" y="0.75" width="1198.5" height="388.5" rx="13.5" fill="none" stroke="#1E2532" stroke-width="1.5" />
+  <rect width="840" height="316" rx="12" fill="#0D1015" />
+  <rect width="840" height="316" rx="12" fill="url(#grid)" />
+  <rect width="840" height="316" rx="12" fill="url(#glow)" />
+  <rect x="0.75" y="0.75" width="838.5" height="314.5" rx="11.5" fill="none" stroke="#242C3A" stroke-width="1.5" />
 
-  <!-- Top Signature Line -->
-  <path d="M 14 1.5 L 1186 1.5" stroke="url(#topBar)" stroke-width="3" stroke-linecap="round" />
+  <!-- Top Crimson Accent -->
+  <rect x="28" y="0" width="120" height="3.5" rx="1.5" fill="#DC2626" />
 
-  <!-- Subtle Data Telemetry Sparkline (Right Decorative Graph) -->
-  <g opacity="0.8">
-    <path d="M 760 172 L 805 165 L 850 175 L 895 145 L 940 153 L 985 115 L 1030 127 L 1075 86 L 1112 94 L 1148 56"
-          fill="none" stroke="url(#waveLine)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-    <circle cx="985" cy="115" r="3" fill="#DC2626" opacity="0.6" />
-    <circle cx="1075" cy="86" r="3" fill="#DC2626" opacity="0.8" />
-    <circle cx="1148" cy="56" r="4.5" fill="#DC2626" class="pulse-dot" />
-  </g>
+  <!-- Top Context Line -->
+  <text x="32" y="38" fill="#F87171" class="sans" font-size="13" font-weight="600">Ciência de Dados &amp; Jornalismo</text>
+  <text x="808" y="38" fill="#64748B" class="sans" font-size="13" font-weight="500" text-anchor="end">Fortaleza, CE  ·  UFC  ·  O POVO+</text>
 
-  <!-- Top Telemetry Header -->
-  <rect x="52" y="34" width="296" height="26" rx="13" fill="#10141B" stroke="#1E2532" stroke-width="1" />
-  <circle cx="69" cy="47" r="4" fill="#10B981" class="pulse-dot" />
-  <text x="82" y="51" fill="#D1D5DB" class="mono" font-size="11" font-weight="600" letter-spacing="1.2">DATA SCIENCE &amp; ENGINEERING</text>
+  <!-- Name (Large, crisp, straight) -->
+  <text x="32" y="96" fill="#F8FAFC" class="sans" font-size="46" font-weight="800" letter-spacing="-0.8">Ayuri Reis<tspan fill="#DC2626" class="cursor" dx="3">_</tspan></text>
 
-  <text x="1148" y="51" fill="#5E6878" class="mono" font-size="11" font-weight="600" text-anchor="end" letter-spacing="1.5">FORTALEZA, BR  //  UFC  //  OP+</text>
-
-  <!-- Main Identity -->
-  <text x="52" y="132" fill="#F3F4F6" class="sans" font-size="56" font-weight="800" letter-spacing="-1">Ayuri Reis<tspan fill="#DC2626" class="cursor" dx="4">_</tspan></text>
-
-  <text x="52" y="172" fill="#D1D5DB" class="sans" font-size="19.5" font-weight="600" letter-spacing="-0.2">
-    Cientista de Dados, Engenheiro de Pipelines &amp; Jornalista Investigativo
+  <!-- Human, well-proportioned bio filling the width cleanly -->
+  <text x="32" y="136" fill="#E2E8F0" class="sans" font-size="16" font-weight="400">
+    Trabalho com coleta, raspagem e análise de dados públicos na Central de Dados O POVO+ e curso
   </text>
-  <text x="52" y="202" fill="#8B95A5" class="sans" font-size="14.5" font-weight="400">
-    Transformo bases públicas massivas, APIs governamentais e auditorias via LAI em sistemas em tempo real, IA e impacto público.
+  <text x="32" y="160" fill="#E2E8F0" class="sans" font-size="16" font-weight="400">
+    Estatística/Dados na UFC. Desenvolvo pipelines em Python, APIs e bases próprias para reportagens.
   </text>
 
   <!-- Divider -->
-  <line x1="52" y1="234" x2="1148" y2="234" stroke="#1E2532" stroke-width="1" />
+  <line x1="32" y1="186" x2="808" y2="186" stroke="#242C3A" stroke-width="1" />
 
-  <!-- Bottom Bento Row inside Hero: Award Spotlight + 3 Clean KPIs -->
-  <rect x="52" y="256" width="496" height="102" rx="10" fill="#10141B" stroke="#422E11" stroke-width="1.2" />
-  <rect x="52" y="256" width="4" height="102" rx="2" fill="#F59E0B" />
-  <text x="76" y="284" fill="#FBBF24" class="mono" font-size="11" font-weight="700" letter-spacing="1.4">★ RECONHECIMENTO NACIONAL • VENCEDOR 2025</text>
-  <text x="76" y="313" fill="#F3F4F6" class="sans" font-size="18.5" font-weight="700">Prêmio Cláudio Weber Abramo</text>
-  <text x="76" y="337" fill="#8B95A5" class="sans" font-size="13">Categoria Dados Abertos — 1ª conquista da história da imprensa cearense</text>
+  <!-- Bottom Row: Award Card + 2 Clean Summary Cards (fills 32..808 = 776px cleanly) -->
+  <!-- Award Card (464px) -->
+  <rect x="32" y="204" width="464" height="88" rx="10" fill="#131820" stroke="#4A3516" stroke-width="1.2" />
+  <rect x="32" y="204" width="4" height="88" rx="2" fill="#D97706" />
+  <text x="52" y="230" fill="#FBBF24" class="sans" font-size="12" font-weight="700" letter-spacing="0.5">PRÊMIO CLÁUDIO WEBER ABRAMO 2025</text>
+  <text x="52" y="254" fill="#F8FAFC" class="sans" font-size="16" font-weight="700">Vencedor na categoria Dados Abertos</text>
+  <text x="52" y="275" fill="#94A3B8" class="sans" font-size="13.5">Investigação via LAI sobre violência letal contra policiais no Ceará</text>
 
-  <!-- KPI 1 -->
-  <rect x="568" y="256" width="180" height="102" rx="10" fill="#10141B" stroke="#1E2532" stroke-width="1.2" />
-  <text x="588" y="284" fill="#F87171" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.2">INVESTIGAÇÕES</text>
-  <text x="588" y="318" fill="#F3F4F6" class="sans" font-size="25" font-weight="800">17+ <tspan fill="#D1D5DB" font-size="13.5" font-weight="600">Notebooks</tspan></text>
-  <text x="588" y="341" fill="#8B95A5" class="sans" font-size="12">19 bases abertas &amp; LAI</text>
+  <!-- Summary 1 (144px) -->
+  <rect x="510" y="204" width="142" height="88" rx="10" fill="#131820" stroke="#242C3A" stroke-width="1.2" />
+  <text x="528" y="230" fill="#94A3B8" class="sans" font-size="12" font-weight="600">Repositório aberto</text>
+  <text x="528" y="258" fill="#F8FAFC" class="sans" font-size="22" font-weight="800">17 notebooks</text>
+  <text x="528" y="277" fill="#64748B" class="sans" font-size="12.5">19 bases tratadas</text>
 
-  <!-- KPI 2 -->
-  <rect x="768" y="256" width="180" height="102" rx="10" fill="#10141B" stroke="#1E2532" stroke-width="1.2" />
-  <text x="788" y="284" fill="#F87171" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.2">TEMPO REAL</text>
-  <text x="788" y="318" fill="#F3F4F6" class="sans" font-size="25" font-weight="800">5.571 <tspan fill="#D1D5DB" font-size="13.5" font-weight="600">Cidades</tspan></text>
-  <text x="788" y="341" fill="#8B95A5" class="sans" font-size="12">6.647 seções a 60 FPS</text>
-
-  <!-- KPI 3 -->
-  <rect x="968" y="256" width="180" height="102" rx="10" fill="#10141B" stroke="#1E2532" stroke-width="1.2" />
-  <text x="988" y="284" fill="#F87171" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.2">ENGENHARIA</text>
-  <text x="988" y="318" fill="#F3F4F6" class="sans" font-size="23" font-weight="800">APIs &amp; IA</text>
-  <text x="988" y="341" fill="#8B95A5" class="sans" font-size="12">FastAPI • DuckDB • YOLO</text>
+  <!-- Summary 2 (142px) -->
+  <rect x="666" y="204" width="142" height="88" rx="10" fill="#131820" stroke="#242C3A" stroke-width="1.2" />
+  <text x="684" y="230" fill="#94A3B8" class="sans" font-size="12" font-weight="600">Aplicações no ar</text>
+  <text x="684" y="258" fill="#F8FAFC" class="sans" font-size="22" font-weight="800">APIs &amp; Mapas</text>
+  <text x="684" y="277" fill="#64748B" class="sans" font-size="12.5">FastAPI · Leaflet · TSE</text>
 </svg>

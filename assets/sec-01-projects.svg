@@ -1,9 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 56" width="100%">
-  <rect width="1200" height="56" fill="transparent" />
-  <line x1="0" y1="48" x2="1200" y2="48" stroke="#1E2532" stroke-width="1.2" />
-  <line x1="0" y1="48" x2="88" y2="48" stroke="#DC2626" stroke-width="2.5" />
-  <rect x="0" y="14" width="28" height="20" rx="4" fill="#10141B" stroke="#DC2626" stroke-width="1" />
-  <text x="14" y="28" fill="#F87171" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11" font-weight="700" text-anchor="middle">01</text>
-  <text x="40" y="29" fill="#F3F4F6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" letter-spacing="1">ECOSSISTEMA DE PROJETOS &amp; ENGENHARIA</text>
-  <text x="1198" y="29" fill="#5E6878" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11" font-weight="600" text-anchor="end" letter-spacing="1.2">CLIQUE NOS CARDS PARA ABRIR</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 46" width="100%">
+  <line x1="0" y1="40" x2="840" y2="40" stroke="#242C3A" stroke-width="1.2" />
+  <line x1="0" y1="40" x2="56" y2="40" stroke="#DC2626" stroke-width="2.5" />
+  <text x="0" y="26" fill="#F8FAFC" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2">Projetos e repositórios</text>
+  <text x="840" y="26" fill="#64748B" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="end">Clique no card para abrir</text>
 </svg>
