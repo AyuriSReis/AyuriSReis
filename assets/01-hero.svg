@@ -30,10 +30,10 @@
   <text x="32" y="96" fill="#F8FAFC" class="sans" font-size="45" font-weight="700" letter-spacing="-0.8">Ayuri Reis<tspan fill="#DC2626" class="cursor" dx="3">_</tspan></text>
 
   <text x="32" y="136" fill="#E2E8F0" class="sans" font-size="15.5" font-weight="400">
-    Trabalho com coleta, raspagem e análise de dados públicos na Central de Dados O POVO+ e estudo
+    Cientista de dados na Central de Dados O POVO+ e graduando em Ciência de Dados na UFC.
   </text>
   <text x="32" y="160" fill="#E2E8F0" class="sans" font-size="15.5" font-weight="400">
-    na UFC. Desenvolvo pipelines em Python, APIs e bases próprias para reportagens investigativas.
+    Construo pipelines em tempo real, APIs analíticas, visão computacional e mapas com Python, SQL, R e JS.
   </text>
 
   <line x1="32" y1="186" x2="808" y2="186" stroke="#242C3A" stroke-width="1" />
