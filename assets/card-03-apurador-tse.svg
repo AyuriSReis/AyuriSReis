@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 232" width="100%">
+  <defs>
+    <linearGradient id="cardGrad03" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131822" />
+      <stop offset="100%" stop-color="#0A0C10" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="588" height="230" rx="12" fill="url(#cardGrad03)" stroke="#1E2532" stroke-width="1.5" />
+  <path d="M 16 1.5 L 130 1.5" stroke="#DC2626" stroke-width="2.5" stroke-linecap="round" />
+
+  <circle cx="34" cy="32" r="3.5" fill="#DC2626" />
+  <text x="46" y="36" fill="#F87171" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">REAL-TIME DATA ENGINEERING • ASYNCIO</text>
+  <text x="562" y="36" fill="#5E6878" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="12" font-weight="700" text-anchor="end">/03</text>
+
+  <text x="28" y="74" fill="#F3F4F6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" letter-spacing="-0.3">apurador-tse-realtime</text>
+
+  <text x="28" y="104" fill="#8B95A5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Arquitetura assíncrona em 3 camadas para ingestão da API do TSE</text>
+  <text x="28" y="126" fill="#8B95A5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">com Token Bucket (70 req/s), cache ETag 304 e dashboard Streamlit.</text>
+
+  <rect x="28" y="150" width="75" height="24" rx="5" fill="#171C26" stroke="#2B3548" stroke-width="1" /><text x="65.5" y="166" fill="#D1D5DB" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="600" text-anchor="middle">AsyncIO</text><rect x="111" y="150" width="60" height="24" rx="5" fill="#171C26" stroke="#2B3548" stroke-width="1" /><text x="141.0" y="166" fill="#D1D5DB" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="600" text-anchor="middle">HTTPX</text><rect x="179" y="150" width="67" height="24" rx="5" fill="#171C26" stroke="#2B3548" stroke-width="1" /><text x="212.5" y="166" fill="#D1D5DB" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="600" text-anchor="middle">SQLite</text><rect x="254" y="150" width="90" height="24" rx="5" fill="#171C26" stroke="#2B3548" stroke-width="1" /><text x="299.0" y="166" fill="#D1D5DB" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="600" text-anchor="middle">Streamlit</text><rect x="352" y="150" width="52" height="24" rx="5" fill="#171C26" stroke="#2B3548" stroke-width="1" /><text x="378.0" y="166" fill="#D1D5DB" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="600" text-anchor="middle">IBGE</text>
+
+  <line x1="28" y1="190" x2="562" y2="190" stroke="#1E2532" stroke-width="1" />
+  <text x="28" y="213" fill="#5E6878" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="600">⚡ FUNIL DE EVENTOS EA14 / EA15 / EA20</text>
+  <text x="562" y="213" fill="#F3F4F6" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11" font-weight="700" text-anchor="end">EXPLORAR REPO →</text>
+</svg>
