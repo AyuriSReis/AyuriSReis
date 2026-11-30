@@ -1,42 +1,76 @@
-# Olá, eu sou o Ayuri Reis 👋
+<div align="center">
 
-### **Cientista de Dados & Jornalista de Dados**  
-🏆 **Vencedor do Prêmio Cláudio Weber Abramo de Jornalismo de Dados 2025 (Categoria Dados Abertos)**
+<img src="./banner-ayuri-reis.svg" alt="Ayuri Reis — Ciência de Dados, Engenharia de Dados & Jornalismo Investigativo" width="100%" />
 
-[![Portfólio Web](https://img.shields.io/badge/Portf%C3%B3lio%20Web-ayurisreis.github.io-B91C1C?style=for-the-badge&logo=google-chrome&logoColor=white)](https://github.com/AyuriSReis/portfolio)
+<br/>
+
+[![Portfólio Web](https://img.shields.io/badge/🌐%20Portf%C3%B3lio%20Interativo-ayurisreis.github.io-B91C1C?style=for-the-badge)](https://ayurisreis.github.io/portfolio/)
+[![Mapa Eleitoral 60 FPS](https://img.shields.io/badge/🗺️%20App%206.647%20Urnas-mapa--ceara--presidente.web.app-0F766E?style=for-the-badge)](https://mapa-ceara-presidente.web.app)
+[![API Segurança Viária](https://img.shields.io/badge/🛣️%20API%20Seguran%C3%A7a%20Vi%C3%A1ria-%2Fexplorar-1D4ED8?style=for-the-badge)](https://api-seguranca-viaria-ce.onrender.com/explorar)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ayuri%20Reis-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayuri-reis-026317345/)
-[![E-mail](https://img.shields.io/badge/E--mail-areiscontatoprofissional%40gmail.com-111111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:areiscontatoprofissional@gmail.com)
+[![E-mail](https://img.shields.io/badge/E--mail-Contato%20Profissional-111111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:areiscontatoprofissional@gmail.com)
 
-Sou **Cientista de Dados** especializado em obtenção, engenharia (ETL), raspagem (*web scraping*), visão computacional, geoprocessamento e análise estatística de dados públicos. Transformo bases governamentais complexas, microdados massivos e levantamentos inéditos via **Lei de Acesso à Informação (LAI)** em pipelines reprodutíveis, ferramentas interativas e investigações guiadas por evidências.
-
----
-
-## 🛠️ Stack Técnica & Ferramentas
-
-- **Linguagens & Bancos de Dados:** `Python` • `SQL (SQLite / PostgreSQL)` • `R` • `HTML/CSS`
-- **Ciência de Dados & Analytics:** `Pandas` • `NumPy` • `Polars` • `Parquet / PyArrow` • `Estatística Aplicada` • `Séries Temporais`
-- **Engenharia de Dados & Automação:** `AsyncIO` • `HTTPX` • `Pipelines ETL` • `Web Scraping` • `Rate Limiting (Token Bucket)` • `APIs Governamentais (TSE, BCB, INEP, INMET, Datasus, CAPES, OFAC)`
-- **Visão Computacional & Machine Learning:** `YOLOv8 (Ultralytics)` • `EasyOCR` • `OpenCV` • `Scikit-Learn`
-- **Geoprocessamento & Dados Espaciais:** `GeoPandas` • `Shapely` • `Folium` • `QGIS` • `GeoJSON / Shapefiles / NDVI`
-- **DataViz & Dashboards:** `Streamlit` • `Plotly` • `Matplotlib` • `Seaborn`
+</div>
 
 ---
 
-## 🚀 Principais Repositórios & Projetos em Destaque
+## 👨‍💻 Sobre Mim
 
-| Repositório / Projeto | Domínio | Descrição & Destaques Técnicos |
-| :--- | :---: | :--- |
-| 📊 [**`jornalismo-de-dados`**](https://github.com/AyuriSReis/jornalismo-de-dados) | **Data Science, CV, Geo & LAI** | Hub central com **17 Jupyter Notebooks (`.ipynb`) em Python**, **19 bases de dados tratadas** e metodologias completas das minhas investigações publicadas na Central de Dados O POVO+. |
-| 🗳️ [**`apurador-tse-realtime`**](https://github.com/AyuriSReis/apurador-tse-realtime) | **Data Engineering & Real-Time** | Pipeline assíncrono em Python (`asyncio` + `httpx`) em 3 camadas com *Token Bucket* (`70 req/s`), cache condicional `ETag` e Dashboard Geoespacial em **Streamlit + Plotly** integrado ao IBGE. |
-| 🌐 [**`portfolio`**](https://github.com/AyuriSReis/portfolio) | **Portfólio Interativo** | Código-fonte do meu site de portfólio com 16 dossiês investigativos, ferramentas eleitorais e de monitoramento econômico, e registros do Prêmio Cláudio Weber Abramo 2025. |
+Sou **Cientista de Dados e Jornalista de Dados** (estudante na **Universidade Federal do Ceará — UFC** e integrante da **Central de Dados O POVO+**), vencedor do **Prêmio Cláudio Weber Abramo de Jornalismo de Dados 2025** na categoria *Dados Abertos*.
+
+Atuo na construção ponta a ponta de **pipelines de engenharia de dados (ETL/ELT)**, **motores assíncronos de captura em tempo real**, **APIs analíticas (`FastAPI` + `DuckDB`/`SQLite`)**, **visão computacional (`YOLOv8` + `EasyOCR`)**, **geoprocessamento (`GeoPandas` / `Leaflet Canvas`)** e **auditoria de bases governamentais via Lei de Acesso à Informação (LAI)**.
 
 ---
 
-## 🔬 Destaques do Portfólio de Investigações ([`jornalismo-de-dados`](https://github.com/AyuriSReis/jornalismo-de-dados))
+## 🏛️ Ecossistema de Projetos & Repositórios
 
-- 🏆 [**Crimes Letais contra Policiais no Ceará (Prêmio Cláudio Weber Abramo 2025)**](https://github.com/AyuriSReis/jornalismo-de-dados/blob/main/notebooks/16_crimes_contra_policiais_ceara_premiada.ipynb) — Modelagem e limpeza de série histórica inédita (2013–2025) obtida via LAI junto à SSPDS/CE, primeira vitória da história de um veículo cearense no maior prêmio de jornalismo de dados do Brasil.
-- 🤖 [**Visão Computacional Híbrida (YOLOv8 + EasyOCR) em Transmissão de Futebol**](https://github.com/AyuriSReis/jornalismo-de-dados/blob/main/notebooks/05_visao_computacional_bets_yolov8_ocr.ipynb) — Processamento automatizado de mais de 6 mil frames da final do Campeonato Cearense 2026 para mensurar o tempo real de tela ocupado por marcas de apostas (*BETs*).
-- 🗺️ [**ETL Geoespacial: As 110 Áreas Excluídas no Plano Diretor de Fortaleza**](https://github.com/AyuriSReis/jornalismo-de-dados/blob/main/notebooks/08_etl_geoespacial_plano_diretor_fortaleza.ipynb) — Extração e conversão programática de memoriais descritivos legislativos (PLC 0049/2025) em 114 polígonos georreferenciados e mapas abertos.
-- 🏦 [**Auditoria do Mecanismo Especial de Devolução (MED) do Pix — Banco Central**](https://github.com/AyuriSReis/jornalismo-de-dados/blob/main/notebooks/01_fraudes_pix_med_bcb.ipynb) — Análise da série histórica oficial (2022–2026) revelando R$ 24,52 bilhões em fraudes confirmadas, 70,6% de rejeição bancária e recuperação efetiva de apenas 8,9%.
-- 🌡️ [**Série Histórica de Ondas de Calor no Brasil (INMET 2015–2025)**](https://github.com/AyuriSReis/jornalismo-de-dados/blob/main/notebooks/06_ondas_de_calor_inmet_2015_2025.ipynb) — Processamento de dados meteorológicos diários em formato `Parquet` para identificação de anomalias térmicas e recordes municipais.
-- ⚽ [**Sports Analytics: Dossiê Neymar Jr. vs. Messi & CR7 (2009–2026)**](https://github.com/AyuriSReis/jornalismo-de-dados/blob/main/notebooks/02_dossie_neymar_analytics.ipynb) — Cruzamento entre eficiência em jogos de alta pressão e mapeamento anatômico de lesões ao longo da carreira.
+### 1. 🔬 Ciência de Dados, Visão Computacional, Geoprocessamento & LAI
+
+| Repositório | Stack Principal | O que você encontra |
+| :--- | :--- | :--- |
+| 📊 [**`jornalismo-de-dados`**](https://github.com/AyuriSReis/jornalismo-de-dados) | `Python` `Pandas` `Plotly` `YOLOv8` `EasyOCR` `GeoPandas` `Parquet` | **Hub Central de Investigações:** **17 Jupyter Notebooks (`.ipynb`)** renderizados no GitHub, **19 bases de dados tratadas** e metodologias completas — incluindo a investigação vencedora do **Prêmio Cláudio Weber Abramo 2025**. |
+
+### 2. ⚡ Engenharia de Dados em Tempo Real & Sistemas Eleitorais
+
+| Repositório | Stack Principal | O que você encontra |
+| :--- | :--- | :--- |
+| 🗺️ [**`eleicoes-2026-repo`**](https://github.com/AyuriSReis/eleicoes-2026-repo) | `Python` `Leaflet Canvas (60 FPS)` `GeoJSON` `Plotly` `ReportLab` | **Cobertura Eleitoral Completa:** Modelo do **Agregador de Pesquisas vs. Urnas**, mapeamento espacial de **6.647 locais de votação** nos 184 municípios do Ceará (identificando as 71 escolas de virada) e web app ao vivo em [**mapa-ceara-presidente.web.app**](https://mapa-ceara-presidente.web.app). |
+| 🌎 [**`eleicoes-2026-int`**](https://github.com/AyuriSReis/eleicoes-2026-int) | `FastAPI` `ThreadPool (40 Workers)` `SQLite` `Google Sheets API` `Docker` | **Motor de Apuração & Automação Editorial 2º Turno:** Coleta concorrente dos **5.571 municípios brasileiros + cidades do exterior**, geração automática de 6 recortes analíticos (Regiões, Estados, 27 Capitais, Mapa-Múndi) e sincronização contínua com Google Sheets e Flourish. |
+| 🗳️ [**`apurador-tse-realtime`**](https://github.com/AyuriSReis/apurador-tse-realtime) | `AsyncIO` `HTTPX` `Token Bucket` `SQLite` `Streamlit` `Plotly` | **Arquitetura em 3 Camadas para a CDN do TSE:** Funil hierárquico orientado a eventos (`EA14`/`EA15`/`EA20`), *rate limiter* assíncrono (`70 req/s`), cache condicional `ETag (304)` e dashboard geoespacial integrado ao IBGE. |
+
+### 3. 🌐 APIs Públicas, Aplicações Web Interativas & Automação
+
+| Repositório | Stack Principal | O que você encontra |
+| :--- | :--- | :--- |
+| 🛣️ [**`interface-grafica`**](https://github.com/AyuriSReis/interface-grafica) | `FastAPI` `DuckDB` `OpenAPI / Swagger` `Docker` `Pytest` `GitHub Actions` | **Segurança Viária CE (Projeto Colaborativo — UFC):** API RESTful pública (`/api/v1`) e interface visual guiada ([`/explorar`](https://api-seguranca-viaria-ce.onrender.com/explorar)) sobre a camada *Gold* de acidentes em rodovias federais do Ceará (**PRF + IBGE + Open-Meteo**), desenvolvido em equipe com amigos da UFC. |
+| 🎓 [**`gabarito-enem-2026`**](https://github.com/AyuriSReis/gabarito-enem-2026) | `Python` `Web Scraping` `GitHub Actions Cron` `Vanilla JS (Zero-CORS)` | **Simulador de Treino & Gabarito Interativo ENEM 2026:** Scraper automatizado das 4 cores de caderno, mapeamento de equivalência canônica das 180 questões, workflow de monitoramento contínuo e web app com calculadora em tempo real. |
+| 📰 [**`portfolio`**](https://github.com/AyuriSReis/portfolio) | `HTML5` `Tailwind CSS` `JavaScript` `Schema.org JSON-LD` | **Site de Portfólio Editorial:** Vitrine interativa em [**ayurisreis.github.io/portfolio**](https://ayurisreis.github.io/portfolio/) reunindo reportagens especiais, ferramentas públicas e registros do Prêmio Cláudio Weber Abramo 2025. |
+
+---
+
+## 🛠️ Matriz de Competências Técnicas
+
+```text
+┌──────────────────────────────┬─────────────────────────────────────────────────────────────────────────────┐
+│ Linguagens & Consultas       │ Python (3.10–3.13) • SQL (DuckDB, SQLite, PostgreSQL) • R • JavaScript • HTML/CSS │
+├──────────────────────────────┼─────────────────────────────────────────────────────────────────────────────┤
+│ Engenharia de Dados & APIs   │ FastAPI • AsyncIO • HTTPX • ThreadPool • Pipelines ETL • Web Scraping • Docker │
+├──────────────────────────────┼─────────────────────────────────────────────────────────────────────────────┤
+│ Ciência de Dados & IA        │ Pandas • NumPy • PyArrow/Parquet • YOLOv8 (Ultralytics) • EasyOCR • OpenCV    │
+├──────────────────────────────┼─────────────────────────────────────────────────────────────────────────────┤
+│ Geoprocessamento & Mapas     │ GeoPandas • Shapely • Leaflet.js (HTML5 Canvas 60 FPS) • TopoJSON/GeoJSON • QGIS │
+├──────────────────────────────┼─────────────────────────────────────────────────────────────────────────────┤
+│ Visualização & Qualidade     │ Streamlit • Plotly • Flourish • OpenAPI/Swagger • Pytest • GitHub Actions CI  │
+└──────────────────────────────┴─────────────────────────────────────────────────────────────────────────────┘
+```
+
+---
+
+## 🏆 Destaques Investigativos ([`jornalismo-de-dados`](https://github.com/AyuriSReis/jornalismo-de-dados))
+
+1. 🥇 [**Letais, violentos e intencionais: os crimes contra policiais no Ceará**](https://github.com/AyuriSReis/jornalismo-de-dados/blob/main/notebooks/16_crimes_contra_policiais_ceara_premiada.ipynb) — **Vencedora do Prêmio Cláudio Weber Abramo 2025 (Categoria Dados Abertos)**. Série histórica inédita (2013–2025) obtida via LAI.
+2. 🤖 [**Visão Computacional no Futebol: Exposição de BETs na Final do Cearense**](https://github.com/AyuriSReis/jornalismo-de-dados/blob/main/notebooks/05_visao_computacional_bets_yolov8_ocr.ipynb) — Detecção híbrida (`YOLOv8` + `EasyOCR`) em mais de 6 mil frames de transmissão ao vivo.
+3. 🗺️ [**ETL Geoespacial: O Mapa das 110 Áreas Excluídas no Plano Diretor de Fortaleza**](https://github.com/AyuriSReis/jornalismo-de-dados/blob/main/notebooks/08_etl_geoespacial_plano_diretor_fortaleza.ipynb) — Conversão automatizada de memoriais descritivos legislativos em 114 polígonos georreferenciados.
+4. 🏦 [**Auditoria das Fraudes no Pix (Mecanismo Especial de Devolução — BCB)**](https://github.com/AyuriSReis/jornalismo-de-dados/blob/main/notebooks/01_fraudes_pix_med_bcb.ipynb) — Análise de 48 milhões de contestações (2022–2026), revelando R$ 24,52 bilhões desviados e recuperação de apenas 8,9%.
+5. 🌡️ [**Ondas de Calor no Brasil: Série Histórica Meteorológica (INMET 2015–2025)**](https://github.com/AyuriSReis/jornalismo-de-dados/blob/main/notebooks/06_ondas_de_calor_inmet_2015_2025.ipynb) — Processamento de microdados climáticos diários em `Parquet` para detecção de anomalias térmicas municipais.
+6. ⚽ [**Dossiê Neymar Jr. vs. Messi & CR7 (Sports Analytics 2009–2026)**](https://github.com/AyuriSReis/jornalismo-de-dados/blob/main/notebooks/02_dossie_neymar_analytics.ipynb) — Cruzamento estatístico entre eficiência em jogos de alta pressão e mapeamento anatômico de lesões.

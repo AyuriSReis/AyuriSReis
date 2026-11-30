@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%" height="100%">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1F1F1F" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="340" fill="#111111" rx="10"/>
+  <rect width="1200" height="340" fill="url(#grid)" rx="10"/>
+
+  <!-- Top Accent Bar -->
+  <rect x="0" y="0" width="1200" height="6" fill="#B91C1C" rx="3"/>
+
+  <!-- Editorial Eyebrow -->
+  <rect x="56" y="38" width="12" height="12" fill="#B91C1C"/>
+  <text x="80" y="49" fill="#D1D5DB" font-family="'Fira Code', Consolas, monospace" font-size="13" font-weight="bold" letter-spacing="3">
+    CIÊNCIA DE DADOS • ENGENHARIA DE DADOS • JORNALISMO INVESTIGATIVO
+  </text>
+
+  <!-- Award Pill -->
+  <rect x="780" y="30" width="364" height="28" fill="#1F1917" stroke="#D97706" stroke-width="1.2" rx="4"/>
+  <text x="962" y="48" fill="#FBBF24" font-family="'Fira Code', Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" letter-spacing="1">
+    🏆 VENCEDOR PRÊMIO CLÁUDIO WEBER ABRAMO 2025
+  </text>
+
+  <!-- Main Title -->
+  <text x="56" y="122" fill="#F9F8F6" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="bold">
+    Ayuri Reis
+  </text>
+  <text x="358" y="122" fill="#B91C1C" font-family="'Fira Code', Consolas, monospace" font-size="56" font-weight="bold">
+    _
+  </text>
+
+  <!-- Subtitle -->
+  <text x="56" y="164" fill="#9CA3AF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19">
+    Pipelines de dados em tempo real, APIs analíticas, visão computacional, geoprocessamento e investigações públicas.
+  </text>
+
+  <!-- Divider -->
+  <line x1="56" y1="194" x2="1144" y2="194" stroke="#262626" stroke-width="1.5"/>
+
+  <!-- Metric Card 1 -->
+  <rect x="56" y="216" width="254" height="92" fill="#18181B" stroke="#27272A" stroke-width="1.2" rx="6"/>
+  <text x="76" y="246" fill="#B91C1C" font-family="'Fira Code', Consolas, monospace" font-size="11" font-weight="bold" letter-spacing="1.5">
+    DATA SCIENCE &amp; LAI
+  </text>
+  <text x="76" y="280" fill="#F9F8F6" font-family="Georgia, serif" font-size="26" font-weight="bold">
+    17 Notebooks
+  </text>
+  <text x="76" y="298" fill="#9CA3AF" font-family="sans-serif" font-size="12">
+    +19 bases públicas e auditorias LAI
+  </text>
+
+  <!-- Metric Card 2 -->
+  <rect x="330" y="216" width="254" height="92" fill="#18181B" stroke="#27272A" stroke-width="1.2" rx="6"/>
+  <text x="350" y="246" fill="#38BDF8" font-family="'Fira Code', Consolas, monospace" font-size="11" font-weight="bold" letter-spacing="1.5">
+    REAL-TIME &amp; ELEIÇÕES
+  </text>
+  <text x="350" y="280" fill="#F9F8F6" font-family="Georgia, serif" font-size="26" font-weight="bold">
+    5.571 Cidades
+  </text>
+  <text x="350" y="298" fill="#9CA3AF" font-family="sans-serif" font-size="12">
+    Apuração TSE + 6.647 locais em 60 FPS
+  </text>
+
+  <!-- Metric Card 3 -->
+  <rect x="604" y="216" width="254" height="92" fill="#18181B" stroke="#27272A" stroke-width="1.2" rx="6"/>
+  <text x="624" y="246" fill="#10B981" font-family="'Fira Code', Consolas, monospace" font-size="11" font-weight="bold" letter-spacing="1.5">
+    APIS &amp; DATA APPS
+  </text>
+  <text x="624" y="280" fill="#F9F8F6" font-family="Georgia, serif" font-size="26" font-weight="bold">
+    FastAPI &amp; DuckDB
+  </text>
+  <text x="624" y="298" fill="#9CA3AF" font-family="sans-serif" font-size="12">
+    Segurança Viária CE, Streamlit &amp; ENEM
+  </text>
+
+  <!-- Metric Card 4 -->
+  <rect x="878" y="216" width="266" height="92" fill="#18181B" stroke="#27272A" stroke-width="1.2" rx="6"/>
+  <text x="898" y="246" fill="#F59E0B" font-family="'Fira Code', Consolas, monospace" font-size="11" font-weight="bold" letter-spacing="1.5">
+    IA &amp; GEOPROCESSAMENTO
+  </text>
+  <text x="898" y="280" fill="#F9F8F6" font-family="Georgia, serif" font-size="26" font-weight="bold">
+    YOLOv8 &amp; GIS
+  </text>
+  <text x="898" y="298" fill="#9CA3AF" font-family="sans-serif" font-size="12">
+    Visão Computacional + EasyOCR + GeoPandas
+  </text>
+</svg>
