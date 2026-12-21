@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://ayurisreis.github.io/portfolio/">
-  <img src="./assets/01-hero.svg" width="100%" alt="Ayuri Reis — Ciência de Dados & Jornalismo" />
+  <img src="./assets/01-hero.svg" width="100%" alt="Ayuri Reis — Ciência de Dados &amp; Engenharia de Dados" />
 </a>
 
 <p align="center">
@@ -34,6 +34,10 @@
 <br/>
 
 <img src="./assets/sec-03-dossiers.svg" width="100%" alt="Alguns cadernos de análise" />
+
+<a href="https://ayurireiscentraldedados.github.io/mapa-arvores-plano-diretor-fortaleza/dossie.html">
+  <img src="./assets/dossier-00-arvores.svg" width="100%" alt="5.773 árvores no Plano Diretor de Fortaleza" />
+</a>
 
 <a href="https://github.com/AyuriSReis/jornalismo-de-dados/blob/main/notebooks/16_crimes_contra_policiais_ceara_premiada.ipynb">
   <img src="./assets/dossier-01-policiais.svg" width="100%" alt="Crimes letais contra policiais no Ceará" />

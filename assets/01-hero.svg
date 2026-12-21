@@ -24,16 +24,16 @@
 
   <rect x="32" y="0" width="116" height="3.5" rx="1.5" fill="#DC2626" />
 
-  <text x="32" y="38" fill="#F87171" class="sans" font-size="13" font-weight="600">Ciência de Dados &amp; Jornalismo</text>
-  <text x="808" y="38" fill="#64748B" class="sans" font-size="13" font-weight="500" text-anchor="end">Fortaleza, CE  ·  UFC  ·  O POVO+</text>
+  <text x="32" y="38" fill="#F87171" class="sans" font-size="13" font-weight="600">Ciência de Dados &amp; Engenharia de Dados</text>
+  <text x="808" y="38" fill="#64748B" class="sans" font-size="13" font-weight="500" text-anchor="end">Fortaleza, CE  ·  UFC  ·  Statlab  ·  O POVO+</text>
 
   <text x="32" y="96" fill="#F8FAFC" class="sans" font-size="45" font-weight="700" letter-spacing="-0.8">Ayuri Reis<tspan fill="#DC2626" class="cursor" dx="3">_</tspan></text>
 
   <text x="32" y="136" fill="#E2E8F0" class="sans" font-size="15.5" font-weight="400">
-    Cientista de dados na Central de Dados O POVO+ e graduando em Ciência de Dados na UFC.
+    Cientista e engenheiro de dados na Central de Dados O POVO+ e pesquisador no Statlab (UFC).
   </text>
   <text x="32" y="160" fill="#E2E8F0" class="sans" font-size="15.5" font-weight="400">
-    Construo pipelines em tempo real, APIs analíticas, visão computacional e mapas com Python, SQL, R e JS.
+    Construo pipelines ETL em tempo real, APIs (FastAPI + DuckDB), visão computacional e mapas com Python, SQL, R e JS.
   </text>
 
   <line x1="32" y1="186" x2="808" y2="186" stroke="#242C3A" stroke-width="1" />
@@ -41,9 +41,9 @@
   <!-- Bottom Row (32..808 = 776px): 420 + 12 + 166 + 12 + 166 = 776px -->
   <rect x="32" y="204" width="420" height="88" rx="10" fill="#131820" stroke="#4A3516" stroke-width="1.2" />
   <rect x="32" y="204" width="4" height="88" rx="2" fill="#D97706" />
-  <text x="50" y="229" fill="#FBBF24" class="sans" font-size="11.5" font-weight="700" letter-spacing="0.4">PRÊMIO CLÁUDIO WEBER ABRAMO 2025</text>
-  <text x="50" y="253" fill="#F8FAFC" class="sans" font-size="15.5" font-weight="700">Vencedor na categoria Dados Abertos</text>
-  <text x="50" y="274" fill="#94A3B8" class="sans" font-size="12.5">Levantamento via LAI sobre crimes contra policiais no CE</text>
+  <text x="50" y="229" fill="#FBBF24" class="sans" font-size="11.5" font-weight="700" letter-spacing="0.4">PRÊMIO CLÁUDIO ABRAMO 2025  ·  4º PRÊMIO CAU/CE</text>
+  <text x="50" y="253" fill="#F8FAFC" class="sans" font-size="15.5" font-weight="700">Vencedor Dados Abertos + Menção Honrosa</text>
+  <text x="50" y="274" fill="#94A3B8" class="sans" font-size="12.5">Crimes contra policiais (LAI) &amp; Mapa do Plano Diretor de Fortaleza</text>
 
   <!-- Summary 1 (166px wide, 18px bold -> plenty of margin!) -->
   <rect x="464" y="204" width="166" height="88" rx="10" fill="#131820" stroke="#242C3A" stroke-width="1.2" />
