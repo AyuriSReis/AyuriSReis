@@ -41,6 +41,9 @@
 <a href="https://mais.opovo.com.br/reportagens-especiais/pauta-eleicoes-2026/2026/09/27/indignacao-calma-ou-tensao-mapeamos-as-emocoes-de-ciro-e-elmano-no-debate-o-povo.html">
   <img src="./assets/dossier-00b-emocoes.svg" width="100%" alt="Mapeador Multimodal de Emoções — Debate O POVO 2026" />
 </a>
+<a href="https://mais.opovo.com.br/reportagens-especiais/pauta-eleicoes-2026/2026/08/10/debate-da-band-ciro-foca-em-criticas-e-elmano-em-gestao.html">
+  <img src="./assets/dossier-00c-debate-band.svg" width="100%" alt="Debate da Band 2026: Ciro foca em críticas e Elmano, em gestão" />
+</a>
 
 <a href="https://github.com/AyuriSReis/jornalismo-de-dados/blob/main/notebooks/16_crimes_contra_policiais_ceara_premiada.ipynb">
   <img src="./assets/dossier-01-policiais.svg" width="100%" alt="Crimes letais contra policiais no Ceará" />
