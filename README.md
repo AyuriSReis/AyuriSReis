@@ -38,6 +38,9 @@
 <a href="https://ayurireiscentraldedados.github.io/mapa-arvores-plano-diretor-fortaleza/dossie.html">
   <img src="./assets/dossier-00-arvores.svg" width="100%" alt="5.773 árvores no Plano Diretor de Fortaleza" />
 </a>
+<a href="https://mais.opovo.com.br/reportagens-especiais/pauta-eleicoes-2026/2026/09/27/indignacao-calma-ou-tensao-mapeamos-as-emocoes-de-ciro-e-elmano-no-debate-o-povo.html">
+  <img src="./assets/dossier-00b-emocoes.svg" width="100%" alt="Mapeador Multimodal de Emoções — Debate O POVO 2026" />
+</a>
 
 <a href="https://github.com/AyuriSReis/jornalismo-de-dados/blob/main/notebooks/16_crimes_contra_policiais_ceara_premiada.ipynb">
   <img src="./assets/dossier-01-policiais.svg" width="100%" alt="Crimes letais contra policiais no Ceará" />
